@@ -1,0 +1,13 @@
+#ifndef VALORES_NULOS_H
+#define VALORES_NULOS_H
+
+#define INT_NULO -999
+#define STR_NULA "##NULO##"
+#define ID_INVALIDO -888
+#define NAO_INICIALIZADO -977
+#define TEMPO_INVALIDO -777
+#define QTD_INVALIDA -1800
+#define PRECO_INVALIDO -900
+#define NAO_ENCONTRADO -666
+
+#endif
